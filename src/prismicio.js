@@ -1,6 +1,6 @@
 import * as prismic from "@prismicio/client";
 import * as prismicNext from "@prismicio/next";
-import config from "../slicemachine.config.json";
+import config from "../prismic.config.json";
 
 /**
  * The project's Prismic repository name.
@@ -16,17 +16,7 @@ export const repositoryName =
  *
  * @type {prismic.ClientConfig["routes"]}
  */
-export const routes = [
-  {
-    type: "page",
-    uid: "home",
-    path: "/:lang",
-  },
-  {
-    type: "page",
-    path: "/:lang/:uid",
-  },
-];
+export const routes = config.routes;
 
 /**
  * Creates a Prismic client for the project's repository. The client is used to

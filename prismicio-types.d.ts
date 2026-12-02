@@ -71,7 +71,9 @@ type PageDocumentDataSlicesSlice =
   | ServicesSliceSlice
   | AboutSliceSlice
   | QuoteSliceSlice
-  | HeroSliceSlice;
+  | HeroSliceSlice
+  | ContentSliceSlice
+  | PriceListSliceSlice;
 
 /**
  * Content for Page documents
@@ -590,6 +592,228 @@ type MapSliceSliceVariation = MapSliceSliceDefault;
 export type MapSliceSlice = prismic.SharedSlice<
   "map_slice",
   MapSliceSliceVariation
+>;
+
+/**
+ * Item in *PriceListSlice → Default → Primary → Items*
+ */
+export interface PriceListSliceSliceDefaultPrimaryItemsItem {
+  /**
+   * Category field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Naša vina
+   * - **API ID Path**: price_list_slice.default.primary.items[].category
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  category: prismic.KeyTextField;
+
+  /**
+   * Label field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Degustacija 1
+   * - **API ID Path**: price_list_slice.default.primary.items[].label
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  label: prismic.KeyTextField;
+
+  /**
+   * Title field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Pinot Sivi · 0,75 L
+   * - **API ID Path**: price_list_slice.default.primary.items[].title
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  title: prismic.KeyTextField;
+
+  /**
+   * Description field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Vino iz vlastite proizvodnje.
+   * - **API ID Path**: price_list_slice.default.primary.items[].description
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  description: prismic.KeyTextField;
+
+  /**
+   * Detail field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Optional detail line
+   * - **API ID Path**: price_list_slice.default.primary.items[].detail
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  detail: prismic.KeyTextField;
+
+  /**
+   * Price field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 12,00 € / boca
+   * - **API ID Path**: price_list_slice.default.primary.items[].price
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  price: prismic.KeyTextField;
+
+  /**
+   * Secondary price field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 16,00 € / L
+   * - **API ID Path**: price_list_slice.default.primary.items[].secondary_price
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  secondary_price: prismic.KeyTextField;
+
+  /**
+   * Base price field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 12,00 € / boca
+   * - **API ID Path**: price_list_slice.default.primary.items[].base_price
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  base_price: prismic.KeyTextField;
+
+  /**
+   * Base price date field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Date
+   * - **Placeholder**: *None*
+   * - **API ID Path**: price_list_slice.default.primary.items[].base_price_date
+   * - **Documentation**: https://prismic.io/docs/field#date
+   */
+  base_price_date: prismic.DateField;
+
+  /**
+   * Image field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Image
+   * - **Placeholder**: *None*
+   * - **API ID Path**: price_list_slice.default.primary.items[].image
+   * - **Documentation**: https://prismic.io/docs/field#image
+   */
+  image: prismic.ImageField<never>;
+
+  /**
+   * CTA field in *PriceListSlice → Default → Primary → Items*
+   *
+   * - **Field Type**: Link
+   * - **Placeholder**: *None*
+   * - **API ID Path**: price_list_slice.default.primary.items[].cta
+   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+   */
+  cta: prismic.LinkField<string, string, unknown, prismic.FieldState, never>;
+}
+
+/**
+ * Primary content in *PriceListSlice → Default → Primary*
+ */
+export interface PriceListSliceSliceDefaultPrimary {
+  /**
+   * Heading field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Cjenik vina i degustacija
+   * - **API ID Path**: price_list_slice.default.primary.heading
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  heading: prismic.KeyTextField;
+
+  /**
+   * Intro field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Upoznajte naš Pinot Sivi...
+   * - **API ID Path**: price_list_slice.default.primary.intro
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  intro: prismic.KeyTextField;
+
+  /**
+   * Currency note field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Sve cijene iskazane su u eurima.
+   * - **API ID Path**: price_list_slice.default.primary.currency_note
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  currency_note: prismic.KeyTextField;
+
+  /**
+   * Footnote field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Degustacije je potrebno unaprijed najaviti.
+   * - **API ID Path**: price_list_slice.default.primary.footnote
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  footnote: prismic.KeyTextField;
+
+  /**
+   * Download file field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Link to Media
+   * - **Placeholder**: *None*
+   * - **API ID Path**: price_list_slice.default.primary.download_file
+   * - **Documentation**: https://prismic.io/docs/field#link-content-relationship
+   */
+  download_file: prismic.LinkToMediaField<prismic.FieldState, never>;
+
+  /**
+   * Items field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Group
+   * - **Placeholder**: *None*
+   * - **API ID Path**: price_list_slice.default.primary.items[]
+   * - **Documentation**: https://prismic.io/docs/field#group
+   */
+  items: prismic.GroupField<
+    Simplify<PriceListSliceSliceDefaultPrimaryItemsItem>
+  >;
+
+  /**
+   * Validity prefix field in *PriceListSlice → Default → Primary*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Cjenik vrijedi od
+   * - **API ID Path**: price_list_slice.default.primary.validity_prefix
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  validity_prefix: prismic.KeyTextField;
+}
+
+/**
+ * Default variation for PriceListSlice Slice
+ *
+ * - **API ID**: `default`
+ * - **Description**: Default
+ * - **Documentation**: https://prismic.io/docs/slice
+ */
+export type PriceListSliceSliceDefault = prismic.SharedSliceVariation<
+  "default",
+  Simplify<PriceListSliceSliceDefaultPrimary>,
+  never
+>;
+
+/**
+ * Slice variation for *PriceListSlice*
+ */
+type PriceListSliceSliceVariation = PriceListSliceSliceDefault;
+
+/**
+ * PriceListSlice Shared Slice
+ *
+ * - **API ID**: `price_list_slice`
+ * - **Description**: *None*
+ * - **Documentation**: https://prismic.io/docs/slice
+ */
+export type PriceListSliceSlice = prismic.SharedSlice<
+  "price_list_slice",
+  PriceListSliceSliceVariation
 >;
 
 /**
@@ -1122,6 +1346,11 @@ declare module "@prismicio/client" {
       MapSliceSliceDefaultPrimary,
       MapSliceSliceVariation,
       MapSliceSliceDefault,
+      PriceListSliceSlice,
+      PriceListSliceSliceDefaultPrimaryItemsItem,
+      PriceListSliceSliceDefaultPrimary,
+      PriceListSliceSliceVariation,
+      PriceListSliceSliceDefault,
       ProjectsSliceSlice,
       ProjectsSliceSliceDefaultPrimaryProjectsItem,
       ProjectsSliceSliceDefaultPrimary,

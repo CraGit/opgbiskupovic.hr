@@ -98,6 +98,16 @@ export function Footer({ settings, navigation }) {
                 </PrismicNextLink>
               </li>
             ))}
+            <li>
+              <Link
+                href={
+                  currentLocale === "/hr" ? "/hr/cjenik" : "/en-us/price-list"
+                }
+                className="font-raleway text-white text-opacity-80 text-sm font-medium transition-all duration-500 hover:text-white"
+              >
+                {currentLocale === "/hr" ? "Cjenik" : "Price list"}
+              </Link>
+            </li>
           </ul>
           <ul className="flex max-sm:items-center flex-col gap-5">
             <li className="text-white text-lg mb-2.5 capitalize font-semibold tracking-wide">

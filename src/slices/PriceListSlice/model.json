@@ -1,0 +1,146 @@
+{
+  "id": "price_list_slice",
+  "name": "PriceListSlice",
+  "type": "SharedSlice",
+  "variations": [
+    {
+      "description": "Default",
+      "docURL": "",
+      "id": "default",
+      "imageUrl": "",
+      "name": "Default",
+      "primary": {
+        "heading": {
+          "config": {
+            "label": "Heading",
+            "placeholder": "Cjenik vina i degustacija"
+          },
+          "type": "Text"
+        },
+        "intro": {
+          "config": {
+            "label": "Intro",
+            "placeholder": "Upoznajte naš Pinot Sivi..."
+          },
+          "type": "Text"
+        },
+        "currency_note": {
+          "config": {
+            "label": "Currency note",
+            "placeholder": "Sve cijene iskazane su u eurima."
+          },
+          "type": "Text"
+        },
+        "footnote": {
+          "config": {
+            "label": "Footnote",
+            "placeholder": "Degustacije je potrebno unaprijed najaviti."
+          },
+          "type": "Text"
+        },
+        "download_file": {
+          "config": {
+            "allowTargetBlank": true,
+            "allowText": true,
+            "label": "Download file",
+            "select": "media"
+          },
+          "type": "Link"
+        },
+        "items": {
+          "config": {
+            "fields": {
+              "category": {
+                "config": {
+                  "label": "Category",
+                  "placeholder": "Naša vina"
+                },
+                "type": "Text"
+              },
+              "label": {
+                "config": {
+                  "label": "Label",
+                  "placeholder": "Degustacija 1"
+                },
+                "type": "Text"
+              },
+              "title": {
+                "config": {
+                  "label": "Title",
+                  "placeholder": "Pinot Sivi · 0,75 L"
+                },
+                "type": "Text"
+              },
+              "description": {
+                "config": {
+                  "label": "Description",
+                  "placeholder": "Vino iz vlastite proizvodnje."
+                },
+                "type": "Text"
+              },
+              "detail": {
+                "config": {
+                  "label": "Detail",
+                  "placeholder": "Optional detail line"
+                },
+                "type": "Text"
+              },
+              "price": {
+                "config": {
+                  "label": "Price",
+                  "placeholder": "12,00 € / boca"
+                },
+                "type": "Text"
+              },
+              "secondary_price": {
+                "config": {
+                  "label": "Secondary price",
+                  "placeholder": "16,00 € / L"
+                },
+                "type": "Text"
+              },
+              "base_price": {
+                "config": {
+                  "label": "Base price",
+                  "placeholder": "12,00 € / boca"
+                },
+                "type": "Text"
+              },
+              "base_price_date": {
+                "config": {
+                  "label": "Base price date"
+                },
+                "type": "Date"
+              },
+              "image": {
+                "config": {
+                  "label": "Image"
+                },
+                "type": "Image"
+              },
+              "cta": {
+                "config": {
+                  "allowTargetBlank": true,
+                  "allowText": true,
+                  "label": "CTA",
+                  "select": null
+                },
+                "type": "Link"
+              }
+            },
+            "label": "Items"
+          },
+          "type": "Group"
+        },
+        "validity_prefix": {
+          "config": {
+            "label": "Validity prefix",
+            "placeholder": "Cjenik vrijedi od"
+          },
+          "type": "Text"
+        }
+      },
+      "version": ""
+    }
+  ]
+}

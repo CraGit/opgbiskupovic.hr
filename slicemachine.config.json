@@ -1,6 +1,6 @@
 {
-  "libraries": ["./src/slices"],
-  "adapter": "@slicemachine/adapter-next",
   "repositoryName": "opgbiskupovichr",
+  "adapter": "@slicemachine/adapter-next",
+  "libraries": ["./src/slices"],
   "localSliceSimulatorURL": "http://localhost:3000/slice-simulator"
 }

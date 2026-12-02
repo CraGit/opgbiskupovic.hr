@@ -1,0 +1,512 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"heading": {
+				"__TYPE__": "FieldContent",
+				"value": "Cjenik vina i degustacija",
+				"type": "Text"
+			},
+			"intro": {
+				"__TYPE__": "FieldContent",
+				"value": "Upoznajte naš Pinot Sivi i doživite degustaciju vina uz okuse domaćih proizvoda.",
+				"type": "Text"
+			},
+			"validity_prefix": {
+				"__TYPE__": "FieldContent",
+				"value": "Cjenik vrijedi od",
+				"type": "Text"
+			},
+			"currency_note": {
+				"__TYPE__": "FieldContent",
+				"value": "Sve cijene iskazane su u eurima.",
+				"type": "Text"
+			},
+			"footnote": {
+				"__TYPE__": "FieldContent",
+				"value": "Degustacije je potrebno unaprijed najaviti.",
+				"type": "Text"
+			},
+			"download_file": {
+				"key": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+				"__TYPE__": "LinkContent",
+				"value": {
+					"__TYPE__": "FileLink",
+					"id": "mock_Media_link",
+					"kind": "file",
+					"name": "Cjenik vina i degustacijskih usluga.xlsx",
+					"url": "https://example.com/cjenik.xlsx",
+					"size": "15440",
+					"text": "Preuzmi cjenik (XLSX)"
+				}
+			},
+			"items": {
+				"__TYPE__": "GroupContentType",
+				"value": [
+					{
+						"__TYPE__": "GroupItemContent",
+						"key": "11111111-1111-4111-8111-111111111111",
+						"value": [
+							[
+								"category",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Naša vina",
+									"type": "Text"
+								}
+							],
+							[
+								"label",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Vino 1",
+									"type": "Text"
+								}
+							],
+							[
+								"title",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Pinot Sivi · 0,75 L",
+									"type": "Text"
+								}
+							],
+							[
+								"description",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Vino iz vlastite proizvodnje.",
+									"type": "Text"
+								}
+							],
+							[
+								"detail",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "",
+									"type": "Text"
+								}
+							],
+							[
+								"price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "12,00 € / boca",
+									"type": "Text"
+								}
+							],
+							[
+								"secondary_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "16,00 € / L",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "12,00 € / boca",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price_date",
+								{
+									"__TYPE__": "FieldContent",
+									"type": "Date",
+									"value": "2025-05-02"
+								}
+							],
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3",
+										"width": 4000,
+										"height": 6000
+									},
+									"url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3",
+									"width": 4000,
+									"height": 6000,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"alt": "Pinot Sivi boca",
+									"credits": null,
+									"__TYPE__": "ImageContent"
+								}
+							],
+							[
+								"cta",
+								{
+									"key": "22222222-2222-4222-8222-222222222222",
+									"__TYPE__": "LinkContent",
+									"value": {
+										"__TYPE__": "ExternalLink",
+										"url": "/hr/kontakt",
+										"text": "Rezerviraj"
+									}
+								}
+							]
+						]
+					},
+					{
+						"__TYPE__": "GroupItemContent",
+						"key": "33333333-3333-4333-8333-333333333333",
+						"value": [
+							[
+								"category",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Naša vina",
+									"type": "Text"
+								}
+							],
+							[
+								"label",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Vino 2",
+									"type": "Text"
+								}
+							],
+							[
+								"title",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Pinot Sivi · rinfuza",
+									"type": "Text"
+								}
+							],
+							[
+								"description",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Vino iz vlastite proizvodnje, dostupno na litru.",
+									"type": "Text"
+								}
+							],
+							[
+								"detail",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "",
+									"type": "Text"
+								}
+							],
+							[
+								"price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "7,00 € / L",
+									"type": "Text"
+								}
+							],
+							[
+								"secondary_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "7,00 € / L",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price_date",
+								{
+									"__TYPE__": "FieldContent",
+									"type": "Date",
+									"value": "2025-05-02"
+								}
+							],
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb",
+										"width": 4000,
+										"height": 6000
+									},
+									"url": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb",
+									"width": 4000,
+									"height": 6000,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"alt": "Pinot Sivi rinfuza",
+									"credits": null,
+									"__TYPE__": "ImageContent"
+								}
+							],
+							[
+								"cta",
+								{
+									"key": "44444444-4444-4444-8444-444444444444",
+									"__TYPE__": "LinkContent",
+									"value": {
+										"__TYPE__": "ExternalLink",
+										"url": "/hr/kontakt",
+										"text": "Rezerviraj"
+									}
+								}
+							]
+						]
+					},
+					{
+						"__TYPE__": "GroupItemContent",
+						"key": "55555555-5555-4555-8555-555555555555",
+						"value": [
+							[
+								"category",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacije",
+									"type": "Text"
+								}
+							],
+							[
+								"label",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija 1",
+									"type": "Text"
+								}
+							],
+							[
+								"title",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija Classic",
+									"type": "Text"
+								}
+							],
+							[
+								"description",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija vina uz uključenu ponudu autohtonih proizvoda. Ponuda je dio degustacije i ne naplaćuje se zasebno.",
+									"type": "Text"
+								}
+							],
+							[
+								"detail",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "DEGUSTACIJA",
+									"type": "Text"
+								}
+							],
+							[
+								"price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "55,00 € / osoba",
+									"type": "Text"
+								}
+							],
+							[
+								"secondary_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "55,00 € / osoba",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price_date",
+								{
+									"__TYPE__": "FieldContent",
+									"type": "Date",
+									"value": "2026-09-10"
+								}
+							],
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3",
+										"width": 4000,
+										"height": 6000
+									},
+									"url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3",
+									"width": 4000,
+									"height": 6000,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"alt": "Degustacija Classic",
+									"credits": null,
+									"__TYPE__": "ImageContent"
+								}
+							],
+							[
+								"cta",
+								{
+									"key": "66666666-6666-4666-8666-666666666666",
+									"__TYPE__": "LinkContent",
+									"value": {
+										"__TYPE__": "ExternalLink",
+										"url": "/hr/kontakt",
+										"text": "Pročitaj više i rezerviraj"
+									}
+								}
+							]
+						]
+					},
+					{
+						"__TYPE__": "GroupItemContent",
+						"key": "77777777-7777-4777-8777-777777777777",
+						"value": [
+							[
+								"category",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacije",
+									"type": "Text"
+								}
+							],
+							[
+								"label",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija 2",
+									"type": "Text"
+								}
+							],
+							[
+								"title",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija Plus",
+									"type": "Text"
+								}
+							],
+							[
+								"description",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "Degustacija vina uz boravak na OPG-u. Trajanje prema dogovoru.",
+									"type": "Text"
+								}
+							],
+							[
+								"detail",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "DEGUSTACIJA",
+									"type": "Text"
+								}
+							],
+							[
+								"price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "70,00 € / osoba",
+									"type": "Text"
+								}
+							],
+							[
+								"secondary_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price",
+								{
+									"__TYPE__": "FieldContent",
+									"value": "70,00 € / osoba",
+									"type": "Text"
+								}
+							],
+							[
+								"base_price_date",
+								{
+									"__TYPE__": "FieldContent",
+									"type": "Date",
+									"value": "2026-09-10"
+								}
+							],
+							[
+								"image",
+								{
+									"origin": {
+										"id": "main",
+										"url": "https://images.unsplash.com/photo-1474722883778-792e7990302f",
+										"width": 4000,
+										"height": 6000
+									},
+									"url": "https://images.unsplash.com/photo-1474722883778-792e7990302f",
+									"width": 4000,
+									"height": 6000,
+									"edit": {
+										"zoom": 1,
+										"crop": {
+											"x": 0,
+											"y": 0
+										},
+										"background": "transparent"
+									},
+									"alt": "Degustacija Plus",
+									"credits": null,
+									"__TYPE__": "ImageContent"
+								}
+							],
+							[
+								"cta",
+								{
+									"key": "88888888-8888-4888-8888-888888888888",
+									"__TYPE__": "LinkContent",
+									"value": {
+										"__TYPE__": "ExternalLink",
+										"url": "/hr/kontakt",
+										"text": "Pročitaj više i rezerviraj"
+									}
+								}
+							]
+						]
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]
